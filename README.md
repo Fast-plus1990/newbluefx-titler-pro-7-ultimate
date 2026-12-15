@@ -74,3 +74,4 @@ Any 64-bit host that supports the NewBlue plugin interface, including common NLE
 NewBlueFX and Titler Pro are trademarks of NewBlue, Inc. Windows is a trademark of Microsoft Corporation. Version numbers and release dates listed here are for reference and may differ from the installer packages distributed by the vendor.
 
 <!-- m:c90268837d -->
+
